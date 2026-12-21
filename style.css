@@ -1,0 +1,28 @@
+/* Code block container */
+pre code.hljs {
+  background-color: #1e1e2e;
+  color: #cdd6f4;
+  border-radius: 6px;
+  padding: 14px;
+}
+
+/* Syntax tokens (applies to all languages, or scope with code.language-csharp) */
+.hljs-keyword,
+.hljs-built_in {
+  color: rgb(74,201,162);
+}
+
+.hljs-string {
+  color: rgb(214,151,108);
+}
+
+.hljs-title,
+.hljs-title.class_,
+.hljs-title.function_ {
+  color: rgb(74,201,162);
+}
+
+.hljs-number,
+.hljs-literal {
+  color: #fab387;
+}
